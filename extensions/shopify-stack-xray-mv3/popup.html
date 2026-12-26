@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify Stack X-Ray</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="Shopify Stack X-Ray" class="brand-icon" width="22" height="22">
+      <div>
+        <div class="brand-name">Shopify Stack X-Ray</div>
+        <div class="brand-sub">100% local DOM &amp; script detector</div>
+      </div>
+    </div>
+    <button id="rescan-btn" type="button" class="top-btn">Rescan</button>
+  </header>
+
+  <main>
+    <section id="status-box" class="notice hidden" role="status"></section>
+
+    <section id="results" class="results hidden">
+      <div class="store-card">
+        <div class="store-head">
+          <div>
+            <div id="store-host" class="store-host"></div>
+            <div id="store-sub" class="store-sub"></div>
+          </div>
+          <span id="shopify-pill" class="pill">-</span>
+        </div>
+        <div id="theme-grid" class="theme-grid"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span id="apps-title" class="panel-title">Detected Marketing &amp; CX Stack</span>
+          <button id="copy-report-btn" type="button" class="mini-btn">Copy summary</button>
+        </div>
+        <div id="apps-list" class="apps-list"></div>
+      </div>
+
+      <div class="cta-card">
+        <div class="cta-eyebrow">ROI &amp; ATTRIBUTION CALCULATORS</div>
+        <div class="cta-title">Quantify paid-ads ROAS leak &amp; vendor cost recovery</div>
+        <p class="cta-copy">Run zero-signup interactive ROI and CFO cost-recovery models for ecommerce storefronts.</p>
+        <div class="cta-links">
+          <a class="cta-btn" href="https://bm16-calcembed.pages.dev/widgets/roas-leak.html" target="_blank" rel="noopener noreferrer">ROAS Leak Calculator</a>
+          <a class="cta-btn secondary" href="https://bm16-calcembed.pages.dev/#catalog" target="_blank" rel="noopener noreferrer">All 4 Calculators</a>
+          <a class="cta-btn secondary" href="https://bm16-calcembed.pages.dev/#brokerbridge" target="_blank" rel="noopener noreferrer">CFO Audit Hub</a>
+        </div>
+        <p class="ftc-note">
+          Disclosure (FTC 16 CFR Part 255): Links to bm16-calcembed.pages.dev open tools operated by Silent Directive LLC. Partner audit or software introductions featured on that site may earn Silent Directive LLC a referral commission at no additional cost to you.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>100% client-side active-tab scan. Zero network calls. Zero trackers.</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

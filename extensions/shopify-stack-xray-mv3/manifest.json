@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Shopify Stack X-Ray \u2014 Theme & App Detector",
+  "short_name": "Shopify X-Ray",
+  "version": "1.0.0",
+  "description": "100% local Shopify theme & app detector for Klaviyo, Gorgias, Yotpo, Recharge, Attentive, Postscript, Triple Whale, and Meta Pixel.",
+  "homepage_url": "https://github.com/silentdirectivellc-hub/b2b-browser-audit-extensions",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "X-Ray Shopify theme & marketing stack",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "shopify-stack-xray@silentdirectivellc.com",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

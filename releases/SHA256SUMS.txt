@@ -1,0 +1,3 @@
+ad3d79ed7f576a2b32049aa0a99f6ec1df62b0ab36a032dfedae7f3aab507c82  aeopulse-inspector-mv3-v1.0.0.zip
+320114c5cfeae9577febdf9c7e33a134250c1641169781a3a0d85bc84cd178af  dmarc-quick-mv3-v1.0.0.zip
+9f447803d765f7620a4d7960b10ba4839b3dfc0b154118fe707d6f922ba11352  shopify-stack-xray-mv3-v1.0.0.zip

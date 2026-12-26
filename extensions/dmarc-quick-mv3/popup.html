@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DMARC Quick Audit</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="DMARC Quick" class="brand-icon" width="22" height="22">
+      <div>
+        <div class="brand-name">DMARC Quick Audit</div>
+        <div class="brand-sub">SPF, DKIM, DMARC &amp; DNS fix</div>
+      </div>
+    </div>
+    <a class="web-link" href="https://sites.silentdirectivellc.com/dmarc/" target="_blank" rel="noopener noreferrer">Web tool</a>
+  </header>
+
+  <form id="audit-form" class="search-row" autocomplete="off">
+    <label class="sr-only" for="domain-input">Domain to audit</label>
+    <input id="domain-input" type="text" placeholder="example.com" spellcheck="false" required>
+    <button id="audit-btn" type="submit">Audit</button>
+  </form>
+
+  <main>
+    <section id="status-box" class="notice hidden" role="status"></section>
+
+    <section id="loading-box" class="loading hidden">
+      <div class="spinner" aria-hidden="true"></div>
+      <div id="loading-text">Querying live SPF, DKIM, DMARC &amp; MX records...</div>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div class="score-card">
+        <div class="score-top">
+          <div id="grade-badge" class="grade-badge">-</div>
+          <div class="score-info">
+            <div id="res-domain" class="res-domain"></div>
+            <div id="res-meta" class="res-meta"></div>
+          </div>
+          <span id="risk-pill" class="pill">-</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-tile">
+            <div class="kpi-label">SPF</div>
+            <div id="kpi-spf" class="kpi-val">-</div>
+            <div id="kpi-spf-sub" class="kpi-sub"></div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-label">DMARC</div>
+            <div id="kpi-dmarc" class="kpi-val">-</div>
+            <div id="kpi-dmarc-sub" class="kpi-sub"></div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-label">DKIM</div>
+            <div id="kpi-dkim" class="kpi-val">-</div>
+            <div id="kpi-dkim-sub" class="kpi-sub"></div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-label">DNSBL / TLS</div>
+            <div id="kpi-trust" class="kpi-val">-</div>
+            <div id="kpi-trust-sub" class="kpi-sub"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span id="fixes-title" class="panel-title">Copy-Paste DNS Fixes</span>
+          <button id="copy-all-btn" type="button" class="mini-btn hidden">Copy all fixes</button>
+        </div>
+        <div id="fixes-list" class="fixes-list"></div>
+      </div>
+
+      <div class="cta-card">
+        <div class="cta-eyebrow">500-DOMAIN BULK AGENCY PACK</div>
+        <div class="cta-title">Auditing client or prospect domains in bulk?</div>
+        <p class="cta-copy">Run up to 500 domains in one CSV with copy-ready DNS remediation. $29 one-time B2B pack — zero recurring subscription.</p>
+        <a id="bulk-link" class="cta-btn" href="https://sites.silentdirectivellc.com/dmarc/#bulk-pack" target="_blank" rel="noopener noreferrer">Get $29 500-Domain Bulk Pack</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Sends queried domain only to sites.silentdirectivellc.com on click. Zero trackers.</span>
+    <span id="quota-meta"></span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

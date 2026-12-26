@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AEOPulse Inspector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="AEOPulse" class="brand-icon" width="22" height="22">
+      <div>
+        <div class="brand-name">AEOPulse Inspector</div>
+        <div class="brand-sub">AI citation &amp; /llms.txt audit</div>
+      </div>
+    </div>
+    <a class="web-link" href="https://sites.silentdirectivellc.com/aeopulse/" target="_blank" rel="noopener noreferrer">Web app</a>
+  </header>
+
+  <form id="audit-form" class="search-row" autocomplete="off">
+    <label class="sr-only" for="domain-input">Domain to inspect</label>
+    <input id="domain-input" type="text" placeholder="example.com" spellcheck="false" required>
+    <button id="inspect-btn" type="submit">Inspect</button>
+  </form>
+
+  <main id="main-content">
+    <section id="status-box" class="notice hidden" role="status"></section>
+
+    <section id="loading-box" class="loading hidden">
+      <div class="spinner" aria-hidden="true"></div>
+      <div id="loading-text">Auditing /llms.txt, AI crawler rules &amp; JSON-LD...</div>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div class="score-card">
+        <div class="grade-wrap">
+          <div id="grade-badge" class="grade-badge">-</div>
+          <div class="score-meta">
+            <div id="res-domain" class="res-domain"></div>
+            <div id="res-score-line" class="res-score-line"></div>
+          </div>
+        </div>
+        <div id="pillars-grid" class="pillars-grid"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title">/llms.txt Status</span>
+          <button id="copy-llms-btn" type="button" class="mini-btn hidden">Copy starter /llms.txt</button>
+        </div>
+        <div id="llms-summary" class="llms-summary"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title">AI Crawler Access</span>
+          <span id="crawler-count" class="panel-meta"></span>
+        </div>
+        <div id="crawler-list" class="crawler-list"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title">Schema &amp; Key Findings</span>
+          <span id="schema-meta" class="panel-meta"></span>
+        </div>
+        <div id="schema-tags" class="tag-row"></div>
+        <ul id="findings-list" class="findings-list"></ul>
+      </div>
+
+      <div class="cta-card">
+        <div class="cta-eyebrow">50-PAGE AGENCY AUDIT PASS</div>
+        <div class="cta-title">Need a full 50-page crawl, client PDF &amp; /llms.txt kit?</div>
+        <p class="cta-copy">One-time $79 agency audit pass. Zero recurring subscription or auto-rebill.</p>
+        <a id="upgrade-link" class="cta-btn" href="https://sites.silentdirectivellc.com/aeopulse/#pricing" target="_blank" rel="noopener noreferrer">View $79 Agency Audit Pass</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Sends queried domain only to sites.silentdirectivellc.com on click. Zero trackers.</span>
+    <span id="quota-meta"></span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
